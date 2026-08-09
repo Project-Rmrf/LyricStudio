@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  🌐 <strong>웹 포트폴리오 사이트</strong>: <a href="index.html">index.html (GitHub Pages)</a> · 🐙 <strong>쇼케이스 Repository</strong>: <a href="https://github.com/Project-Rmrf/LyricStudio">Project-Rmrf/LyricStudio</a>
+  🌐 <strong>웹 포트폴리오 사이트</strong>: <a href="https://project-rmrf.github.io/LyricStudio/">project-rmrf.github.io/LyricStudio</a> · 🐙 <strong>쇼케이스 Repository</strong>: <a href="https://github.com/Project-Rmrf/LyricStudio">Project-Rmrf/LyricStudio</a>
 </p>
 
 ---
