@@ -1,10 +1,7 @@
 # 🎵 LyricStudio
 
-<p align="center">
-  <img src="assets/icon.png" alt="LyricStudio Icon" width="96">
-</p>
-
-> 다국어 가사 타임라인 편집, Gemini AI 기반 자동 싱크, 시네마틱 이펙트와 MP4 렌더링까지 — 가사 비디오 제작에 필요한 모든 워크플로를 하나의 데스크톱 프로그램 안에서 처리합니다.
+> 다국어 가사 타임라인 편집, Gemini AI 기반 자동 싱크, 시네마틱 이펙트와 MP4 렌더링까지 -
+> 가사 비디오 제작에 필요한 모든 워크플로를 하나의 데스크톱 프로그램 안에서 처리합니다.
 
 <p align="center">
   <img src="screenshot.png" alt="LyricStudio 메인 편집 화면" width="840" style="border-radius: 12px; box-shadow: 0 20px 50px rgba(0,0,0,0.8);">
