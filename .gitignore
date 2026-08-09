@@ -1,0 +1,17 @@
+# 쇼케이스 전용 저장소 설정
+# 민감한 데이터 및 개인 미디어 파일만 차단합니다.
+
+# 개인 프로젝트 미디어 및 캐시 차단
+projects/
+*.json
+!project.json
+*.npy
+*.mp3
+*.wav
+*.mp4
+error_log.txt
+
+# 가상환경 및 로컬 설정 파일 차단
+venv/
+.env
+.vscode/

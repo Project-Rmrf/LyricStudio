@@ -1,0 +1,717 @@
+{
+    "title": "로키(ROKI)",
+    "artist": "미키토P",
+    "album_art": "album_art.jpg",
+    "audio": "audio.mp3",
+    "profiles": [
+        {
+            "id": "p1",
+            "name": "미키토",
+            "color": "#665491"
+        },
+        {
+            "id": "p2",
+            "name": "린짱",
+            "color": "#d9d96c"
+        }
+    ],
+    "lyrics": [
+        {
+            "text": "로키(ROKI)",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "미키토P",
+            "pronunciation": ""
+        },
+        {
+            "text": "",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "move",
+            "original": "",
+            "pronunciation": ""
+        },
+        {
+            "text": "자 졸음타파",
+            "time": 17.46,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "さあ　眠眠打破",
+            "pronunciation": "사- 민민다하"
+        },
+        {
+            "text": "낮밤 역전",
+            "time": 18.79,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "昼夜逆転",
+            "pronunciation": "츄-야 갸쿠텐"
+        },
+        {
+            "text": "VOX AC 30와트",
+            "time": 19.59,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "VOX AC30W",
+            "pronunciation": "봇쿠스 에이시- 산쥬- 왓토"
+        },
+        {
+            "text": "텔레캐스터 짊어진 서브컬쳐 보이가",
+            "time": 21.44,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "テレキャスター背負ったサブカルボーイが",
+            "pronunciation": "테레캬스타- 세옷타 사부카루 보-이가"
+        },
+        {
+            "text": "밴드 멤버로 만세-",
+            "time": 23.28,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "バンド仲間にやっほー",
+            "pronunciation": "반도 나카마니 얏호-"
+        },
+        {
+            "text": "아르바이트는 음침 모드",
+            "time": 24.84,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "アルバイトはネクラモード",
+            "pronunciation": "아루바이토와 네쿠라 모-도"
+        },
+        {
+            "text": "합동 공연에는 AT 필드",
+            "time": 26.29,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "対バンにはATフィールド",
+            "pronunciation": "타이반니와 AT 휘-루도"
+        },
+        {
+            "text": "“낯가림” 선언으로 도망칠 셈이냐 BOY",
+            "time": 27.95,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "“人見知り”宣言で逃げる気か BOY",
+            "pronunciation": "히토미시리 센겐데 니게루 키카 BOY"
+        },
+        {
+            "text": "그리 말해도 도련님 아가씨 돈도 재능도",
+            "time": 33.83,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ゆーて　お坊っちゃん　お嬢ちゃん　お金も才能も",
+            "pronunciation": "유-테 오봇챵 오죠-챵 오카네모 사이노-모"
+        },
+        {
+            "text": "어중간하게 있을 뿐이지 성가시네요",
+            "time": 37.69,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "なまじっかあるだけ厄介でやんす",
+            "pronunciation": "나마짓카 아루다케 얏카이데얀스"
+        },
+        {
+            "text": "Boys be ambitious...",
+            "time": 40.97,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "Boys be ambitious...",
+            "pronunciation": "Boys be ambitious..."
+        },
+        {
+            "text": "네 네",
+            "time": 42.01,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ハイハイ",
+            "pronunciation": "하이 하이"
+        },
+        {
+            "text": "like this old man",
+            "time": 42.58,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "like this old man",
+            "pronunciation": "like this old man"
+        },
+        {
+            "text": "긴 앞머리 넌 누구의 신자?",
+            "time": 43.97,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "長い前髪　君　誰の信者",
+            "pronunciation": "나가이 마에가미 키미 다레노 신쟈"
+        },
+        {
+            "text": "신자 신자",
+            "time": 49.73,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "信者　信者",
+            "pronunciation": "신쟈 신쟈"
+        },
+        {
+            "text": "착각하지 마 교주는 네놈이야",
+            "time": 56.82,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "勘違いすんな　教祖はオマエだ",
+            "pronunciation": "칸치가이 슨나 쿄-소와 오마에다"
+        },
+        {
+            "text": "로키로키의 로큰로큰 롤",
+            "time": 59.99,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ロキロキのロックンロックンロール",
+            "pronunciation": "로키로키노 롯쿤롯쿤 로-루"
+        },
+        {
+            "text": "연주하는 일렉트릭 기타는",
+            "time": 62.52,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "かき鳴らすエレクトリックギターは",
+            "pronunciation": "카키나라스 에레쿠토릿쿠 기타-와"
+        },
+        {
+            "text": "Don't Stop! Don't Stop!",
+            "time": 64.79,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "Don't Stop!　Don't Stop!",
+            "pronunciation": "Don't Stop! Don't Stop!"
+        },
+        {
+            "text": "자 너의 모든 것을",
+            "time": 66.3,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "さあ君の全てを",
+            "pronunciation": "사- 키미노 스베테오"
+        },
+        {
+            "text": "전부 드러내 보이라고",
+            "time": 67.86,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "曝け出してみせろよ",
+            "pronunciation": "사라케 다시테 미세로요"
+        },
+        {
+            "text": "로키로키의 로큰로큰 롤",
+            "time": 69.55,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ロキロキのロックンロックンロール",
+            "pronunciation": "로키로키노 롯쿤롯쿤 로-루"
+        },
+        {
+            "text": "자",
+            "time": 72.86,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "さあ",
+            "pronunciation": "사-"
+        },
+        {
+            "text": "일진월보",
+            "time": 73.24,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "日進月歩",
+            "pronunciation": "닛신겟포"
+        },
+        {
+            "text": "좋은 곡 쓰고 있어?",
+            "time": 74.05,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "いい曲書いてる？",
+            "pronunciation": "이이 쿄쿠 카이테루?"
+        },
+        {
+            "text": "오는 사람 늘고 있어?",
+            "time": 74.86,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "動員ふえてる？",
+            "pronunciation": "도-인 후에테루?"
+        },
+        {
+            "text": "「지명도는 있는데 그다지 인기는 안 나오니",
+            "time": 75.66,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "「知名度あるけど人気はそんなにないから",
+            "pronunciation": "치메이도 아루케도 닌키와 손나니 나이카라"
+        },
+        {
+            "text": "여러모로 큰일이네요.」",
+            "time": 77.71,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "色々大変ですね。」",
+            "pronunciation": "이로이로 타이헨데스네.」"
+        },
+        {
+            "text": "대놓고 말하지 말라고 익명의 아이콘",
+            "time": 78.86,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "はっきり言うなよ　匿名アイコン",
+            "pronunciation": "핫키리 이우나요 토쿠메이 아이콘"
+        },
+        {
+            "text": "확실히 보여주지 않는 실사의 아이콘",
+            "time": 80.44,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "はっきり見せない　実写のアイコン",
+            "pronunciation": "핫키리 미세나이 짓샤노 아이콘"
+        },
+        {
+            "text": "나이는 먹을 만큼 먹고 자의식은 아직 BOY",
+            "time": 82.25,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "いい歳こいて自意識まだ BOY",
+            "pronunciation": "이이 토시 코이테 지이시키 마다 BOY"
+        },
+        {
+            "text": "까놓고 얼마나 영리하게 빈틈없이 해봤자",
+            "time": 88.05,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ぶっちゃけどんだけ賢くあざとくやったって",
+            "pronunciation": "붓챠케 돈다케 카시코쿠 아자토쿠 얏탓테"
+        },
+        {
+            "text": "10년 후에 메이크업은 벗겨진다고",
+            "time": 92.08,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "１０年後にメイクは落ちてんだよ",
+            "pronunciation": "쥬-넨고니 메이쿠와 오치텐다요"
+        },
+        {
+            "text": "Boys be ambitious...",
+            "time": 95.14,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "Boys be ambitious...",
+            "pronunciation": "Boys be ambitious..."
+        },
+        {
+            "text": "네 네",
+            "time": 96.22,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ハイハイ",
+            "pronunciation": "하이 하이"
+        },
+        {
+            "text": "like this old man",
+            "time": 96.93,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "like this old man",
+            "pronunciation": "like this old man"
+        },
+        {
+            "text": "어?",
+            "time": 97.88,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "えっ",
+            "pronunciation": "엣"
+        },
+        {
+            "text": "살아남기 위해서야 결정해 Take a \"Selfy\"",
+            "time": 98.31,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "生き抜くためだ　キメろTake a “Selfy”",
+            "pronunciation": "이키누쿠 타메다 키메로 Take a \"Selfy\""
+        },
+        {
+            "text": "\"Selfy\" \"Selfy\"",
+            "time": 103.9,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "“Selfy”　“Selfy”",
+            "pronunciation": "\"Selfy\" \"Selfy\""
+        },
+        {
+            "text": "죽지 말자고 서로 말이야!",
+            "time": 110.99,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "死ぬんじゃねえぞ　お互いにな！",
+            "pronunciation": "시눈쟈 네-조 오타가이니나!"
+        },
+        {
+            "text": "로키로키의 로큰로큰 롤",
+            "time": 114.33,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ロキロキのロックンロックンロール",
+            "pronunciation": "로키로키노 롯쿤롯쿤 로-루"
+        },
+        {
+            "text": "얄팍한 러브송이라도 좋아",
+            "time": 116.81,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "薄っぺらいラブソングでもいい",
+            "pronunciation": "우슷페라이 라부송구데모 이이"
+        },
+        {
+            "text": "Don't Stop! Don't Stop!",
+            "time": 119.26,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "Don't Stop!　Don't Stop!",
+            "pronunciation": "Don't Stop! Don't Stop!"
+        },
+        {
+            "text": "자 눈앞의 저 아이를",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "さあ目の前のあの子を",
+            "pronunciation": "사- 메노 마에노 아노 코오"
+        },
+        {
+            "text": "꿰뚫어 보이라고",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "撃ち抜いてみせろよ",
+            "pronunciation": "우치 누이테 미세로요"
+        },
+        {
+            "text": "로키로키의 로큰로큰 롤",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ロキロキのロックンロックンロール",
+            "pronunciation": "로키로키노 롯쿤롯쿤 로-루"
+        },
+        {
+            "text": "적당히 얼버무려선 만족할 수 없어",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "お茶を濁してちゃ満足できない",
+            "pronunciation": "오챠오 니고시테챠 만조쿠 데키나이"
+        },
+        {
+            "text": "스튜디오에 옮겨진 스로트 코트는",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "スタジオに運ばれた　スロートコートは",
+            "pronunciation": "스타지오니 하코바레타 스로-토 코-토와"
+        },
+        {
+            "text": "안심 불안심 프레셔로 가득",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "安心不安心プレッシャーでいっぱい",
+            "pronunciation": "안신 후안신 푸렛샤-데 잇파이"
+        },
+        {
+            "text": "「실은 어제(밤)부터",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "「実は昨夜きのうから",
+            "pronunciation": "지츠와 키노-카라"
+        },
+        {
+            "text": "감기 때문에 목소리가 안 나와요」",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "風邪で声が出ません」",
+            "pronunciation": "카제데 코에가 데마센」"
+        },
+        {
+            "text": "뭐? 뭐? 뭐? 뭐?",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "は？　は？　は？　は？",
+            "pronunciation": "하? 하? 하? 하?"
+        },
+        {
+            "text": "하아…",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "はあ…",
+            "pronunciation": "하-…"
+        },
+        {
+            "text": "잠꼬대는 자면서 해",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "寝言は寝て言え",
+            "pronunciation": "네고토와 네테 이에"
+        },
+        {
+            "text": "베이비",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ベイビー",
+            "pronunciation": "베이비-"
+        },
+        {
+            "text": "베이비",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ベイビー",
+            "pronunciation": "베이비-"
+        },
+        {
+            "text": "베이비",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ベイビー",
+            "pronunciation": "베이비-"
+        },
+        {
+            "text": "베이비",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ベイビー",
+            "pronunciation": "베이비-"
+        },
+        {
+            "text": "베이비",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ベイビー",
+            "pronunciation": "베이비-"
+        },
+        {
+            "text": "베이비",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ベイビー",
+            "pronunciation": "베이비-"
+        },
+        {
+            "text": "베이비",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ベイビー",
+            "pronunciation": "베이비-"
+        },
+        {
+            "text": "베이비",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ベイビー",
+            "pronunciation": "베이비-"
+        },
+        {
+            "text": "죽지 말자고 서로 말이야!",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "死ぬんじゃねえぞ　お互いにな！",
+            "pronunciation": "시눈쟈 네-조 오타가이니나!"
+        },
+        {
+            "text": "로키로키의 로큰로큰 롤",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ロキロキのロックンロックンロール",
+            "pronunciation": "로키로키노 롯쿤롯쿤 로-루"
+        },
+        {
+            "text": "연주하는 일렉트릭 기타는",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "かき鳴らすエレクトリックギターは",
+            "pronunciation": "카키나라스 에레쿠토릿쿠 기타-와"
+        },
+        {
+            "text": "Don't Stop! Don't Stop!",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "Don't Stop!　Don't Stop!",
+            "pronunciation": "Don't Stop! Don't Stop!"
+        },
+        {
+            "text": "자 너의 모든 것을",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "さあ君の全てを",
+            "pronunciation": "사- 키미노 스베테오"
+        },
+        {
+            "text": "전부 드러내 보이라고",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "曝け出してみせろよ",
+            "pronunciation": "사라케 다시테 미세로요"
+        },
+        {
+            "text": "로키로키의 로큰로큰 롤",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ロキロキのロックンロックンロール",
+            "pronunciation": "로키로키노 롯쿤롯쿤 로-루"
+        },
+        {
+            "text": "로키로키의 로큰로큰 롤",
+            "time": 0.0,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "ロキロキのロックンロックンロール",
+            "pronunciation": "로키로키노 롯쿤롯쿤 로-루"
+        },
+        {
+            "text": "죽지 말자고",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "死ぬんじゃねえぞ",
+            "pronunciation": "시눈쟈 네-조"
+        },
+        {
+            "text": "죽지 말자고",
+            "time": 0.0,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "死ぬんじゃねえぞ",
+            "pronunciation": "시눈쟈 네-조"
+        },
+        {
+            "text": "죽기 싫은 건 피차일반이야!",
+            "time": 206.82,
+            "profile": "p2",
+            "ignore": false,
+            "behavior": "none",
+            "original": "死にたかねえのはお互い様！",
+            "pronunciation": "시니타카네-노와 오타가이사마!"
+        },
+        {
+            "text": "",
+            "time": 210.57,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "move",
+            "original": "",
+            "pronunciation": ""
+        },
+        {
+            "text": "",
+            "time": 230.5,
+            "profile": "p1",
+            "ignore": false,
+            "behavior": "none",
+            "original": "",
+            "pronunciation": ""
+        }
+    ],
+    "highlight_color": "#665491",
+    "volume_gain": 1.0,
+    "channel": "LyricMont",
+    "album_art_thumb": "album_art_thumb.jpg"
+}
